@@ -1,4 +1,5 @@
 # 📘 Big Data Analytics Mini Project – Student Performance Analyzer
+  
 ---
 
 ## 📊 Repository Status
@@ -23,10 +24,10 @@ It demonstrates a complete workflow: **data ingestion, preprocessing, feature en
 
 | Feature | Description |
 | ------- | ----------- |
-| Data Analysis | Explore student demographics, GPA, study time, attendance, and extracurricular metrics. |
-| Predictive Analytics | Build models to predict GPA and grade classification. |
-| Clustering | Segment students into top performers, self-learners, underperformers, and at-risk students. |
-| Visualization | Histograms, scatter plots, boxplots, heatmaps, and cluster visualizations. |
+| Data Analysis | Explore student demographics, GPA, study time, attendance, and extracurricular metrics |
+| Predictive Analytics | Build models to predict GPA and grade classification |
+| Clustering | Segment students into top performers, self-learners, underperformers, and at-risk students |
+| Visualization | Histograms, scatter plots, boxplots, heatmaps, and cluster visualizations |
 
 ---
 
@@ -49,56 +50,50 @@ It demonstrates a complete workflow: **data ingestion, preprocessing, feature en
 * Jupyter Notebook or JupyterLab  
 
 ### Installation & Setup
-```bash
 # Clone the repository
 git clone https://github.com/Devendra440/Big-Data-Analytics-Mini-Project.git
 cd Big-Data-Analytics-Mini-Project
 
 # Install dependencies
 pip install pyspark pandas matplotlib seaborn scikit-learn jupyter
-````
+🗂️ Dataset
+Original Dataset Features
+Feature	Description
+StudentID	Unique student identifier
+Name	Student name
+Age	Student age
+Gender	Male/Female
+GPA	Overall GPA
+GradeClass	Grade (A, B, C, etc.)
+StudyTimeWeekly	Weekly study hours
+Absences	Number of absences
+ParentalSupport	Yes/No
+Tutoring	Yes/No
+Extracurricular	Yes/No
+Sports	Participation points
+Music	Participation points
+Volunteering	Hours of volunteering
 
----
+Additional Features for Analysis
+Exam scores: Math, Science, English, History, CS, PE
 
-## 🗂️ Dataset
+Monthly attendance
 
-### Original Dataset Features
+Parental involvement metrics: PTM attendance, home study support
 
-| Feature         | Description               |
-| --------------- | ------------------------- |
-| StudentID       | Unique student identifier |
-| Name            | Student name              |
-| Age             | Student age               |
-| Gender          | Male/Female               |
-| GPA             | Overall GPA               |
-| GradeClass      | Grade (A, B, C, etc.)     |
-| StudyTimeWeekly | Weekly study hours        |
-| Absences        | Number of absences        |
-| ParentalSupport | Yes/No                    |
-| Tutoring        | Yes/No                    |
-| Extracurricular | Yes/No                    |
-| Sports          | Participation points      |
-| Music           | Participation points      |
-| Volunteering    | Hours of volunteering     |
+Socio-economic metrics: family income, internet access
 
-### Additional Features for Analysis
+Behavioral data: class participation, assignment submissions
 
-* Exam scores: Math, Science, English, History, CS, PE
-* Monthly attendance
-* Parental involvement metrics: PTM attendance, home study support
-* Socio-economic metrics: family income, internet access
-* Behavioral data: class participation, assignment submissions
+Dataset Links:
 
-**Dataset Links:**
+📁 CSV File – Student Performance CSV
 
-* 📁 CSV File – [Student Performance CSV](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_data%20_.csv)
-* 📊 Kaggle Dataset – [Students Performance Dataset](https://www.kaggle.com/datasets/rabieelkharoua/students-performance-dataset)
+📊 Kaggle Dataset – Students Performance Dataset
 
----
-
-## 📈 Methodology & Workflow
-
-### Workflow Diagram
+📈 Methodology & Workflow
+Workflow Diagram
+mermaid
 graph TD;
 A[Start: Define Problem] --> B[Data Ingestion: Read CSV]
 B --> C[Data Preprocessing: Clean, Handle Missing Values]
@@ -108,95 +103,96 @@ E --> F[Predictive Analytics: Regression & Classification Models]
 F --> G[Clustering: K-Means Student Segmentation]
 G --> H[Results & Visualization: Graphs, Tables, Insights]
 H --> I[End]
-```
+🔍 Exploratory Data Analysis (EDA)
+Student Demographics Overview: Count by Gender, Ethnicity, GradeClass; Age distribution
 
----
+GPA Distribution Analysis: Histogram, Boxplots by Gender & Ethnicity
 
-## 🔍 Exploratory Data Analysis (EDA)
+Subject-wise Performance: Boxplots for Math, Science, English; Top subjects
 
-* Student Demographics Overview: Count by Gender, Ethnicity, GradeClass; Age distribution
-* GPA Distribution Analysis: Histogram, Boxplots by Gender & Ethnicity
-* Subject-wise Performance: Boxplots for Math, Science, English; Top subjects
-* Attendance & Participation Analysis: Heatmap of attendance vs GPA; StudyTime vs GPA scatter plot
-* Parental & Socio-Economic Insights: Correlation analysis; Family income vs GPA scatter plot
-* Extra-Curricular Activities Analysis: Sports, Music, Volunteering vs GPA; Cluster insights
+Attendance & Participation Analysis: Heatmap of attendance vs GPA; StudyTime vs GPA scatter plot
 
----
+Parental & Socio-Economic Insights: Correlation analysis; Family income vs GPA scatter plot
 
-## 🤖 Predictive Analytics
+Extra-Curricular Activities Analysis: Sports, Music, Volunteering vs GPA; Cluster insights
 
-### Regression: GPA Prediction
+Sample Data Summary Table
+Metric	Value
+Total Students	395
+Average Age	16.5
+Average GPA	2.82
+Male Students	192
+Female Students	203
+Students with Tutoring	145
+Students with Extracurricular	210
 
-* Linear Regression using PySpark ML
-* RMSE used for evaluation
+🤖 Predictive Analytics
+Regression: GPA Prediction
+Linear Regression using PySpark ML
 
-### Classification: Grade Class Prediction
+RMSE used for evaluation
 
-* Decision Tree Classifier for GradeClass prediction
-* Accuracy measured using MulticlassClassificationEvaluator
+Classification: Grade Class Prediction
+Decision Tree Classifier for GradeClass prediction
 
-### Model Evaluation & Metrics
+Accuracy measured using MulticlassClassificationEvaluator
 
-| Model                      | Metric   | Value  |
-| -------------------------- | -------- | ------ |
-| Linear Regression (GPA)    | RMSE     | 0.2626 |
-| Decision Tree (GradeClass) | Accuracy | 0.6786 |
+Model Evaluation & Metrics
+Model	Metric	Value
+Linear Regression (GPA)	RMSE	0.2626
+Decision Tree (GradeClass)	Accuracy	0.6786
 
-### Feature Importance
+GPA by Grade Class
+GradeClass	Avg GPA
+A	3.04
+B	2.93
+C	2.05
+D	1.28
 
-* Top predictors: StudyTimeWeekly, Attendance, Math/Science Scores, ParentalSupport
+Feature Importance
+Top predictors: StudyTimeWeekly, Attendance, Math/Science Scores, ParentalSupport
 
----
+🧮 Clustering & Segmentation
+K-Means Clustering (k=4): Top performers, Self-learners, Underperformers, At-risk students
 
-## 🧮 Clustering & Segmentation
+Cluster Summary Table
+Cluster	Count	Avg GPA	Characteristics
+Top Performers	95	3.45	High GPA, high study time
+Self-Learners	120	2.85	Moderate GPA, independent learners
+Underperformers	90	2.10	Low GPA, poor attendance
+At-Risk	90	1.35	Very low GPA, low engagement
 
-* **K-Means Clustering (k=4):** Top performers, Self-learners, Underperformers, At-risk students
-* Visualizations: Scatter plots of GPA vs Attendance, Cluster distribution pie chart
+Visualizations: Scatter plots of GPA vs Attendance, Cluster distribution pie chart
 
----
+📊 Results & Insights
+Identified top-performing students & subjects
 
-## 📊 Results & Insights
+Observed patterns by Gender, Age, and Demographics
 
-* Identified **top-performing students & subjects**
-* Observed patterns by **Gender, Age, and Demographics**
-* Correlations between **attendance, study time, and GPA**
-* Recommendations: Personalized interventions, balanced academic and extracurricular growth
+Correlations between attendance, study time, and GPA
 
----
+Students with strong parental support achieve higher GPAs
 
-## 📚 Resources & Project Files
+Balanced academics and extracurriculars improve performance
 
-* 🔗 GitHub Repository – [Project Link](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/tree/main)
-* 📊 Project PPTX – [Student Performance Analyzer PPTX](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/BDA%20Mini%20Project%20Student%20Performance%20Analyzer.pptx)
-* 📄 Project Report PDF – [Student Performance Report](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_Using_Pyspark.pdf)
-* 📚 Full Documentation PDF – [Project Documentation](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Big%20Data%20Analytics%20Mini%20Project.pdf)
-* 📁 CSV Data File – [Student Performance CSV](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_data%20_.csv)
-* 📊 Kaggle Dataset – [Students Performance Dataset](https://www.kaggle.com/datasets/rabieelkharoua/students-performance-dataset)
+Actionable Recommendations: Personalized interventions, mentoring programs, and resource allocation
 
----
+📚 Resources & Project Files
+🔗 GitHub Repository – Project Link
 
-## 👨‍💻 Author & Links
+📊 Project PPTX – Student Performance Analyzer PPTX
 
-**Author:** P. Devendra Gupta
+📄 Project Report PDF – Student Performance Report
 
-* 🔗 [GitHub](https://github.com/Devendra440)
-* 🔗 [LinkedIn](https://www.linkedin.com/in/pinnam-devendra-gupta-b3b306291/)
+📚 Full Documentation PDF – Project Documentation
 
----
----
+📁 CSV Data File – Student Performance CSV
 
-This **README.md** now includes:  
+📊 Kaggle Dataset – Students Performance Dataset
 
-- Repository status  
-- Project overview and folder name  
-- Dataset description with CSV & Kaggle links  
-- Technology stack  
-- Getting started instructions  
-- Workflow diagram using Mermaid  
-- Detailed EDA, predictive analytics, clustering  
-- Results & insights  
-- Project PPTX, PDF report, documentation links  
-- Author info  
+👨‍💻 Author & Links
+Author: P. Devendra Gupta
 
----
+🔗 GitHub
 
+🔗 LinkedIn
