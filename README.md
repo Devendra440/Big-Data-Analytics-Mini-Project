@@ -1,5 +1,5 @@
 # 📘 Big Data Analytics Mini Project – Student Performance Analyzer
-  
+
 ---
 
 ## 📊 Repository Status
@@ -50,12 +50,14 @@ It demonstrates a complete workflow: **data ingestion, preprocessing, feature en
 * Jupyter Notebook or JupyterLab  
 
 ### Installation & Setup
+```bash
 # Clone the repository
 git clone https://github.com/Devendra440/Big-Data-Analytics-Mini-Project.git
 cd Big-Data-Analytics-Mini-Project
 
 # Install dependencies
 pip install pyspark pandas matplotlib seaborn scikit-learn jupyter
+
 🗂️ Dataset
 Original Dataset Features
 Feature	Description
@@ -73,8 +75,8 @@ Extracurricular	Yes/No
 Sports	Participation points
 Music	Participation points
 Volunteering	Hours of volunteering
-
 Additional Features for Analysis
+
 Exam scores: Math, Science, English, History, CS, PE
 
 Monthly attendance
@@ -87,13 +89,13 @@ Behavioral data: class participation, assignment submissions
 
 Dataset Links:
 
-📁 CSV File – Student Performance CSV
+**Dataset Sources:**  
+* Kaggle – [Students Performance Dataset](https://www.kaggle.com/datasets/rabieelkharoua/students-performance-dataset)  
+* CSV Data File – [Student Performance CSV](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_data%20_.csv)  
 
-📊 Kaggle Dataset – Students Performance Dataset
 
 📈 Methodology & Workflow
 Workflow Diagram
-mermaid
 graph TD;
 A[Start: Define Problem] --> B[Data Ingestion: Read CSV]
 B --> C[Data Preprocessing: Clean, Handle Missing Values]
@@ -103,7 +105,9 @@ E --> F[Predictive Analytics: Regression & Classification Models]
 F --> G[Clustering: K-Means Student Segmentation]
 G --> H[Results & Visualization: Graphs, Tables, Insights]
 H --> I[End]
+
 🔍 Exploratory Data Analysis (EDA)
+
 Student Demographics Overview: Count by Gender, Ethnicity, GradeClass; Age distribution
 
 GPA Distribution Analysis: Histogram, Boxplots by Gender & Ethnicity
@@ -125,14 +129,15 @@ Male Students	192
 Female Students	203
 Students with Tutoring	145
 Students with Extracurricular	210
-
 🤖 Predictive Analytics
 Regression: GPA Prediction
+
 Linear Regression using PySpark ML
 
 RMSE used for evaluation
 
 Classification: Grade Class Prediction
+
 Decision Tree Classifier for GradeClass prediction
 
 Accuracy measured using MulticlassClassificationEvaluator
@@ -141,18 +146,18 @@ Model Evaluation & Metrics
 Model	Metric	Value
 Linear Regression (GPA)	RMSE	0.2626
 Decision Tree (GradeClass)	Accuracy	0.6786
-
 GPA by Grade Class
 GradeClass	Avg GPA
 A	3.04
 B	2.93
 C	2.05
 D	1.28
-
 Feature Importance
+
 Top predictors: StudyTimeWeekly, Attendance, Math/Science Scores, ParentalSupport
 
 🧮 Clustering & Segmentation
+
 K-Means Clustering (k=4): Top performers, Self-learners, Underperformers, At-risk students
 
 Cluster Summary Table
@@ -165,6 +170,7 @@ At-Risk	90	1.35	Very low GPA, low engagement
 Visualizations: Scatter plots of GPA vs Attendance, Cluster distribution pie chart
 
 📊 Results & Insights
+
 Identified top-performing students & subjects
 
 Observed patterns by Gender, Age, and Demographics
@@ -178,21 +184,20 @@ Balanced academics and extracurriculars improve performance
 Actionable Recommendations: Personalized interventions, mentoring programs, and resource allocation
 
 📚 Resources & Project Files
-🔗 GitHub Repository – Project Link
 
-📊 Project PPTX – Student Performance Analyzer PPTX
+* 🔗 **GitHub Repository:** [Big Data Analytics Mini Project](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/tree/main)  
+* 📊 **Project PPTX:** [Student Performance Analyzer PPTX](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/BDA%20Mini%20Project%20Student%20Performance%20Analyzer.pptx)  
+* 📄 **Project Report PDF:** [Student Performance Report](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_Using_Pyspark.pdf)  
+* 📚 **Project Documentation PDF:** [Full Documentation](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Big%20Data%20Analytics%20Mini%20Project.pdf)  
+* 📁 **CSV Data File:** [Student Performance CSV](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_data%20_.csv)  
+* 📊 **Kaggle Dataset:** [Students Performance Dataset](https://www.kaggle.com/datasets/rabieelkharoua/students-performance-dataset)  
 
-📄 Project Report PDF – Student Performance Report
-
-📚 Full Documentation PDF – Project Documentation
-
-📁 CSV Data File – Student Performance CSV
-
-📊 Kaggle Dataset – Students Performance Dataset
-
+---
 👨‍💻 Author & Links
-Author: P. Devendra Gupta
 
-🔗 GitHub
+## Author & Links
 
-🔗 LinkedIn
+👨‍💻 **Author:** P. Devendra Gupta  
+
+* 🔗 [GitHub](https://github.com/Devendra440)  
+* 🔗 [LinkedIn](https://www.linkedin.com/in/pinnam-devendra-gupta-b3b306291/) 
