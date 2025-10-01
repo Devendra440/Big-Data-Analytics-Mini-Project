@@ -1,133 +1,215 @@
-Student Performance Analyzer
+# 📘 Big Data Analytics Mini Project – Student Performance Analyzer
 
-A Big Data Analytics Mini Project
+**Submitted By:** P. Devendra Gupta  
+**Roll No:** 2211CS010440  
+**Section:** S2-58  
+**Course:** Big Data Analytics (BDA) Minor Project  
+**Mini Project Title:** Student Performance Analyzer  
 
-🔹 Overview
+---
 
-This project analyzes student performance data using Big Data Analytics techniques.
-It explores study habits, attendance, family support, demographics, and subject scores to find patterns that affect student grades.
+## 📑 Table of Contents
 
-The project uses PySpark for scalable analysis and Python libraries like Pandas, Matplotlib, and Seaborn for visualization.
+1. [Executive Summary & Introduction](#executive-summary--introduction)  
+   - 1.1 Project Overview  
+   - 1.2 Objectives  
+   - 1.3 Expected Outcomes  
+2. [Dataset Description](#dataset-description)  
+   - 2.1 Original Dataset Features  
+   - 2.2 Additional Data Features for Analysis  
+3. [Methodology & Technical Stack](#methodology--technical-stack)  
+   - 3.1 Data Collection  
+   - 3.2 Data Cleaning & Preprocessing  
+   - 3.3 Feature Engineering  
+   - 3.4 Technology Stack (Python & PySpark)  
+4. [Exploratory Data Analysis (EDA)](#exploratory-data-analysis-eda)  
+5. [Predictive Analytics](#predictive-analytics)  
+6. [Advanced Analytics](#advanced-analytics)  
+7. [Results and Insights](#results-and-insights)  
+8. [Graphs, Tables & Image Placeholders](#graphs-tables--image-placeholders)  
+9. [Conclusion](#conclusion)  
+10. [Future Scope](#future-scope)  
+11. [References](#references)  
+12. [Project & Resources](#project--resources)  
 
-🔹 Objectives
+---
 
-Identify top-performing students and subjects.
+## Executive Summary & Introduction
 
-Evaluate factors that influence GPA (study time, attendance, extracurriculars).
+### 1.1 Project Overview
+This mini project applies **Big Data Analytics techniques** to analyze student academic performance datasets collected from multiple schools and courses.  
+The analysis aims to uncover patterns, trends, and factors that influence student grades, such as **study habits, attendance, participation, demographic information, and subject-specific performance**.  
+We use **PySpark** for scalable analytics and **Python libraries** like Pandas, Matplotlib, and Seaborn for visualization to generate actionable insights for educators, administrators, and students.
 
-Understand demographic and socio-economic patterns.
+### 1.2 Objectives
+* Identify high-performing students and subjects.  
+* Evaluate factors influencing GPA: attendance, study time, and extracurricular engagement.  
+* Analyze demographic and socio-economic patterns affecting performance.  
+* Develop predictive models for GPA and grade classification.  
+* Segment students into meaningful clusters for targeted interventions.  
 
-Build predictive models for GPA and grade classification.
+### 1.3 Expected Outcomes
+* Understand key performance drivers.  
+* Identify students at risk and top performers.  
+* Visualize subject-wise and demographic trends.  
+* Provide recommendations for improving student support and learning strategies.  
 
-Segment students into clusters for targeted interventions.
+---
 
-🔹 Dataset
+## Dataset Description
 
-Main Features: StudentID, Age, Gender, GPA, Grade, Study Time, Absences, Tutoring, Extracurriculars.
+### 2.1 Original Dataset Features
 
-Additional Features: Subject exam scores, Attendance %, Family income, Parental support, Class participation.
+| Feature | Description |
+| ------- | ----------- |
+| StudentID | Unique student identifier |
+| Name | Student name |
+| Age | Student age |
+| Gender | Male/Female |
+| GPA | Overall GPA |
+| GradeClass | Grade (A, B, C, etc.) |
+| StudyTimeWeekly | Weekly study hours |
+| Absences | Number of absences |
+| ParentalSupport | Yes/No |
+| Tutoring | Yes/No |
+| Extracurricular | Yes/No |
+| Sports | Participation points |
+| Music | Participation points |
+| Volunteering | Hours of volunteering |
 
-📊 Dataset Source: Kaggle – Students Performance Dataset
+### 2.2 Additional Data Features for Analysis
+* Exam scores: Math, Science, English, History, CS, PE  
+* Monthly attendance percentage  
+* Parental involvement: PTM attendance, home study support  
+* Socio-economic data: Family income, internet access  
+* Behavioral data: Class participation, assignment submission  
 
-📁 CSV Data File: Student Performance CSV
+**Dataset Sources:**  
+* Kaggle – [Students Performance Dataset](https://www.kaggle.com/datasets/rabieelkharoua/students-performance-dataset)  
+* CSV Data File – [Student Performance CSV](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_data%20_.csv)  
 
-🔹 Methodology
+---
 
-Data Collection & Cleaning – Handling missing values, encoding categories.
+## Methodology & Technical Stack
 
-Feature Engineering – Creating new metrics (activity score, subject GPAs).
+### 3.1 Data Collection
+* Consolidated multiple school records into a single CSV file containing demographics, academic performance, and activity metrics.
 
-Exploratory Data Analysis (EDA) – Understanding GPA distribution, attendance patterns, subject scores.
+### 3.2 Data Cleaning & Preprocessing
+* Removed missing or invalid values.  
+* Filtered StudentID=0 or inconsistent entries.  
+* Encoded categorical variables using **StringIndexer**.  
 
-Predictive Modeling –
+### 3.3 Feature Engineering
+* Combined numeric and indexed categorical features into a **features column** for ML models.  
+* Derived metrics like total extracurricular points and subject-specific GPA.  
 
-Linear Regression → Predict GPA
+### 3.4 Technology Stack
+* **PySpark** – Scalable analytics & ML modeling  
+* **Pandas** – Data wrangling & conversion  
+* **Matplotlib & Seaborn** – Visualizations  
+* **Scikit-learn (optional)** – Additional ML evaluation  
 
-Decision Tree → Predict Grade Class
+---
 
-Clustering – Segmenting students into groups (Top performers, Self-learners, At-risk).
+## Exploratory Data Analysis (EDA)
+* Student Demographics Overview: Count by Gender, Ethnicity, GradeClass; Age distribution histograms  
+* GPA Distribution Analysis: Histogram, Boxplots by Gender & Ethnicity  
+* Subject-wise Performance: Boxplots for Math, Science, English; Top-performing subjects  
+* Attendance & Participation Analysis: Heatmap of attendance vs GPA; StudyTimeWeekly vs GPA scatter plot  
+* Parental & Socio-Economic Insights: Correlation of parental support vs GPA; Family income vs GPA scatter plots  
+* Extra-Curricular Activities Analysis: Bar charts for Sports, Music, Volunteering; Cluster analysis  
 
-🔹 Tools & Technologies
+---
 
-PySpark – Big Data analytics & ML modeling.
+## Predictive Analytics
 
-Pandas – Data wrangling.
+### 5.1 Regression: GPA Prediction
+* Linear Regression using PySpark ML  
+* RMSE used for accuracy evaluation  
 
-Matplotlib & Seaborn – Visualizations.
+### 5.2 Classification: Grade Class Prediction
+* Decision Tree Classifier for GradeClass prediction  
+* Accuracy measured using MulticlassClassificationEvaluator  
 
-Scikit-learn – ML modeling & evaluation.
+### 5.3 Model Evaluation & Metrics
 
-🔹 Results & Insights
+| Model | Metric | Value |
+| ----- | ------ | ----- |
+| Linear Regression (GPA) | RMSE | 0.2626 |
+| Decision Tree (GradeClass) | Accuracy | 0.6786 |
 
-More study time → higher GPA.
+### 5.4 Feature Importance Analysis
+* Top predictors: StudyTimeWeekly, Attendance, Math/Science Scores, ParentalSupport  
 
-Good attendance improves performance.
+---
 
-Balanced academics + extracurriculars = best results.
+## Advanced Analytics
+* Correlation Heatmap & Pairplots for numeric features (GPA, Attendance, StudyTime, Scores)  
+* K-Means Clustering (k=4): Top performers, self-learners, underperformers, at-risk students  
+* Visualizing clusters: Scatter plots of GPA vs Attendance; Pie chart of cluster percentages  
 
-Students with strong parental support perform better.
+---
 
-Clustering identified at-risk students for early support.
+## Results and Insights
+* Top-performing students & subjects identified  
+* Patterns observed by Gender, Age, and Demographics  
+* Correlations between attendance, study time, and GPA  
+* Actionable Recommendations: Personalized interventions, encourage balanced academics & extracurriculars, monitor trends  
 
-🔹 Key Visuals
+---
 
-GPA Distribution Histogram
+## Graphs, Tables & Image Placeholders
+1. Histogram of GPA  
+2. Boxplots by Gender/Ethnicity  
+3. Subject-wise performance boxplots  
+4. Attendance vs GPA heatmap  
+5. StudyTime vs GPA scatter plot  
+6. Parental support vs GPA bar chart  
+7. Feature importance horizontal bar chart  
+8. Cluster scatter plots  
+9. Correlation heatmap  
 
-Gender-wise GPA Boxplot
+---
 
-Study Time vs GPA Scatter Plot
+## Conclusion
+* Successfully demonstrated Big Data Analytics in education  
+* PySpark & Python enabled scalable analysis and visualization  
+* Revealed performance patterns, key influencers, and student segmentation  
+* Insights can support data-driven decision-making for educators and administrators  
 
-Attendance vs GPA Heatmap
+---
 
-Feature Importance Bar Chart
+## Future Scope
+* Predict future performance using digital learning tracking  
+* Integrate real-time digital learning data  
+* AI-based personalized learning recommendations  
+* Expand dataset with psychological and behavioral metrics  
 
-Student Clusters Visualization
+---
 
-🔹 Tables
+## References
+1. PySpark ML Documentation  
+2. Matplotlib & Seaborn Libraries Documentation  
+3. Kaggle Students Performance Dataset  
+4. Research Papers on Educational Data Mining  
 
-Model Evaluation:
+---
 
-Model	Metric	Value
-Linear Regression	RMSE	0.26
-Decision Tree	Accuracy	67.8%
+## Project & Resources
 
-Average GPA by Grade Class:
+* 🔗 **GitHub Repository:** [Big Data Analytics Mini Project](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/tree/main)  
+* 📊 **Project PPTX:** [Student Performance Analyzer PPTX](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/BDA%20Mini%20Project%20Student%20Performance%20Analyzer.pptx)  
+* 📄 **Project Report PDF:** [Student Performance Report](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_Using_Pyspark.pdf)  
+* 📚 **Project Documentation PDF:** [Full Documentation](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Big%20Data%20Analytics%20Mini%20Project.pdf)  
+* 📁 **CSV Data File:** [Student Performance CSV](https://github.com/Devendra440/Big-Data-Analytics-Mini-Project/blob/main/7.Student_performance%20Using%20Pyspark/Student_performance_data%20_.csv)  
+* 📊 **Kaggle Dataset:** [Students Performance Dataset](https://www.kaggle.com/datasets/rabieelkharoua/students-performance-dataset)  
 
-Grade	Avg GPA
-A	3.04
-B	2.93
-C	2.05
-D	1.28
-🔹 Conclusion
+---
 
-Big Data Analytics effectively reveals key factors in student performance.
+## Author & Links
 
-Predictive models provide valuable insights for educators and administrators.
+👨‍💻 **Author:** P. Devendra Gupta  
 
-Clustering helps detect top performers and at-risk students.
-
-🔹 Future Scope
-
-Real-time student progress monitoring.
-
-AI-based personalized learning support.
-
-Integration of psychological & behavioral data for deeper insights.
-
-🔹 Project & Resources
-
-🔗 GitHub Repository: Big Data Analytics Mini Project
-
-📊 Project PPTX: BDA Mini Project – Student Performance Analyzer
-
-📄 Project Report PDF: Student Performance Report
-
-📚 Documentation PDF: Project Documentation
-
-🔹 Author & Links
-
-👨‍💻 Author: P. Devendra Gupta
-
-🔗 GitHub
-
-🔗 LinkedIn
+* 🔗 [GitHub](https://github.com/Devendra440)  
+* 🔗 [LinkedIn](https://www.linkedin.com/in/pinnam-devendra-gupta-b3b306291/)  
