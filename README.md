@@ -99,8 +99,6 @@ pip install pyspark pandas matplotlib seaborn scikit-learn jupyter
 ## 📈 Methodology & Workflow
 
 ### Workflow Diagram
-
-```mermaid
 graph TD;
 A[Start: Define Problem] --> B[Data Ingestion: Read CSV]
 B --> C[Data Preprocessing: Clean, Handle Missing Values]
